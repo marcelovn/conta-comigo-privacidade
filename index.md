@@ -45,4 +45,4 @@ O app foi feito para crianças e segue o princípio de não coletar nenhuma info
 
 Desenvolvedor: **NogueTech (Marcelo Vasconcelos Nogueira)**
 
-Dúvidas sobre esta política ou sobre o app: contacomigo@gmail.com
+Dúvidas sobre esta política ou sobre o app: contato.noguetech@gmail.com
