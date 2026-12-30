@@ -6,7 +6,7 @@ title: Política de Privacidade - Contito
 
 _Última atualização: 30 de dezembro de 2026_
 
-Esta política vale para o app **Contito** (pacote `conta.comigo`, antes chamado Conta Comigo), publicado no Google Play pelo desenvolvedor **NogueTech**.
+Esta política vale para o app **Contito: Matemática no ritmo** (antes **Conta Comigo: No Seu Ritmo**), pacote `conta.comigo`, publicado no Google Play pelo desenvolvedor **NogueTech (Marcelo Vasconcelos Nogueira)**.
 
 O Contito é um app educativo de matemática para crianças. Esta política explica, de forma simples, o que acontece com as informações dentro do app.
 
@@ -43,6 +43,6 @@ O app foi feito para crianças e segue o princípio de não coletar nenhuma info
 
 ## Contato
 
-Desenvolvedor: **NogueTech**
+Desenvolvedor: **NogueTech (Marcelo Vasconcelos Nogueira)**
 
 Dúvidas sobre esta política ou sobre o app: contacomigo@gmail.com
